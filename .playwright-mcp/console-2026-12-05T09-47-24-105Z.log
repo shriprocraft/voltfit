@@ -1,0 +1,5 @@
+[  194677ms] [ERROR] Failed to load resource: net::ERR_CONNECTION_REFUSED @ http://localhost:3217/_next/image?url=%2Fimages%2Fcta-squat.webp&w=1200&q=75:1
+[  207366ms] [ERROR] Failed to load resource: net::ERR_CONNECTION_REFUSED @ http://localhost:3217/credits?_rsc=5CB68i4pnAekjehf:1
+[  260001ms] [ERROR] Failed to load resource: net::ERR_CONNECTION_REFUSED @ http://localhost:3217/credits?_rsc=5CB68i4pnAekjehf:1
+[  287905ms] [ERROR] Failed to load resource: net::ERR_CONNECTION_REFUSED @ http://localhost:3217/credits?_rsc=5CB68i4pnAekjehf:1
+[  298537ms] [ERROR] Failed to load resource: net::ERR_CONNECTION_REFUSED @ http://localhost:3217/credits?_rsc=5CB68i4pnAekjehf:1

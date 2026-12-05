@@ -1,0 +1,32 @@
+@import "tailwindcss";
+@import "tw-animate-css";
+
+@theme {
+  --color-background: #050505;
+  --color-card: #101010;
+  --color-secondary: #171717;
+  --color-foreground: #ffffff;
+  --color-muted: #a0a0a0;
+  --color-primary: #a8d52a;
+  --color-primary-hover: #b9eb35;
+  --color-primary-foreground: #050505;
+  --color-border: #242424;
+  --color-ring: #b9eb35;
+  --font-sans: var(--font-poppins), ui-sans-serif, system-ui, sans-serif;
+  --font-display: var(--font-urbanist), ui-sans-serif, system-ui, sans-serif;
+  --shadow-glow: 0 0 32px -6px rgb(168 213 42 / 0.45);
+}
+
+@layer base {
+  html { color-scheme: dark; scroll-padding-top: 72px; }
+  @media (prefers-reduced-motion: no-preference) { html { scroll-behavior: smooth; } }
+  @media (prefers-reduced-motion: reduce) {
+    *, *::before, *::after { animation-duration: 0.01ms !important; animation-iteration-count: 1 !important; transition-duration: 0.01ms !important; }
+  }
+  * { @apply border-border; }
+  body { @apply bg-background font-sans text-foreground antialiased; overflow-x: clip; }
+}
+
+@utility container-x { margin-inline: auto; width: 100%; max-width: 1200px; padding-inline: 1.25rem; }
+@utility section-y { padding-block: 4rem; @variant lg { padding-block: 5.5rem; } }
+@utility no-scrollbar { scrollbar-width: none; &::-webkit-scrollbar { display: none; } }
